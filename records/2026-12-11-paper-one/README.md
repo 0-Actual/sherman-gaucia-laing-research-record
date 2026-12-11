@@ -19,3 +19,12 @@ The mathematical source is OpenAI’s October 7, 2026 manuscript, cited at the r
 QEL contributions are subject to the repository’s [Noncommercial Research and Evaluation License](../../LICENSE.md), within its scope. Third-party material retains its own rights.
 
 Reviewed edition: December 11, 2026.
+
+
+---
+
+## Clarification — December 11, 2026, 5:16 p.m. Eastern Standard Time
+
+The interacting agent introduced the unsolicited statement concerning OpenAI, its models, and its other work. Sherman Gaucia Laing did not put that statement forward. Its inclusion was an unwarranted addition by the interacting agent and should not be attributed to him or treated as an expression of his purpose.
+
+Paper One presents his study of the specific mathematical works under review, with the mathematics and biblical explanations together. The original wording is retained to preserve the publication record; this addendum clarifies responsibility for that wording.
