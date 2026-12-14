@@ -1,0 +1,20 @@
+# Quantum.Earth.Laing: Papers XI–XX
+
+Sherman G. Laing · Research direction and teaching design · Prepared with AI assistance
+
+These ten conditional teaching editions follow the OpenAI manuscripts identified below. Each edition opens with Scripture and contains a guided reading, finite calculations, review limits, and source and third-party notices. Scripture frames the questions; it does not substitute for mathematical proof. OpenAI is credited for the source manuscripts and their arguments. The QEL study does not independently certify the general theorems or claim publication priority.
+
+| Paper | Edition | Original manuscript (cover date) |
+|---|---|---|
+| 11 | [Read Paper XI](XI/records/2026-12-13-paper-eleven/README.md) | [Goldfeld’s analytic density conjecture and the 2-converse for elliptic curves](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026/paper.pdf), October 7, 2026 |
+| 12 | [Read Paper XII](XII/records/2026-12-14-paper-twelve/README.md) | [The mean analytic rank of quadratic twists of elliptic curves](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-mean-analytic-rank-of-quadratic-twists-of-elliptic-curves-October-6-2026/paper.pdf), October 6, 2026 |
+| 13 | [Read Paper XIII](XIII/records/2026-12-14-paper-thirteen/README.md) | [Ordinary two-point correlations of multiplicative functions](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf), September 24, 2026 |
+| 14 | [Read Paper XIV](XIV/records/2026-12-14-paper-fourteen/README.md) | [The Deligne–Drinfeld conjecture](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf), September 23, 2026 |
+| 15 | [Read Paper XV](XV/records/2026-12-14-paper-fifteen/README.md) | [Reconstruction of Function Fields from Mod-ℓ Milnor K-Theory](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Reconstruction-of-Function-Fields-from-Mod-ell-Milnor-K-Theory-October-5-2026/mod-ell-bogomolov-pop.pdf), October 5, 2026 |
+| 16 | [Read Paper XVI](XVI/records/2026-12-14-paper-sixteen/README.md) | [Reconstruction from Milnor K-theory modulo the characteristic](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Reconstruction-from-Milnor-K-theory-modulo-the-characteristic-October-5-2026/paper.pdf), October 5, 2026 |
+| 17 | [Read Paper XVII](XVII/records/2026-12-14-paper-seventeen/README.md) | [The Bogomolov–Pop reconstruction theorem](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-Bogomolov-Pop-reconstruction-theorem-September-23-2026/paper.pdf), September 23, 2026 |
+| 18 | [Read Paper XVIII](XVIII/records/2026-12-14-paper-eighteen/README.md) | [Unrestricted pro-modularity at the prime two](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026/two-adic-promodularity.pdf), October 6, 2026 |
+| 19 | [Read Paper XIX](XIX/records/2026-12-14-paper-nineteen/README.md) | [The Dimension of the Two-Adic Hecke Algebra at Odd Level](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/The-Dimension-of-the-Two-Adic-Hecke-Algebra-at-Odd-Level-October-5-2026/two-adic-hecke.pdf), October 5, 2026 |
+| 20 | [Read Paper XX](XX/records/2026-12-14-paper-twenty/README.md) | [Fontaine–Mazur modularity at the prime 2](https://github.com/openai/math/blob/14ea6cac63e09eabec378c78c21b8c106640cc33/preprints/Fontaine-Mazur-modularity-at-the-prime-2-October-6-2026/paper.pdf), October 6, 2026 |
+
+For the offline reader, download the files with their folders intact and open the HTML. Follow each edition’s own license and notices. These terms do not alter the licenses of third-party sources. The SGL Prime fingerprints are integrity checks, not signatures.
