@@ -1,0 +1,7 @@
+# Scope and conditions · Paper XXX
+
+The September 24 source is OpenAI’s *The Restricted Geometric Langlands Equivalence in Positive Characteristic*, 39 pages. The nine chapters of the reading cover 49 studies. Source §9 (printed pp. 33–38) keeps the geometric base fixed while extending coefficients from the rational ℓ-adic field to its algebraic closure. It treats the actual cohomological sheaf categories, connective affine test families and coherent Hecke diagrams. For the projective line, it uses connectedness and nonzero objects instead of the comparison of actions for other curves.
+
+Theorem 1.5 detects nonempty clopen summands for a **given compatible rational spectral action**. This does not assert rational points on each component. Corollary 9.5 assumes a **given canonical primed arithmetic comparison over the rational coefficient field** with compatible excursion and spherical Hecke actions. Neither the geometric comparison nor equality of the support supplies that map.
+
+The geometric proof uses the primed and characteristic-zero equivalences, coefficient and compactness inputs, geometric Satake, geometric nearby cycles, and the dimension and support results identified in the reading. The finite checks do not independently establish those inputs or the source theorems. The coherent eigenobject assertion concerns the ind-constructible dg category; it includes no assertion of a Weil structure, boundedness or perversity.

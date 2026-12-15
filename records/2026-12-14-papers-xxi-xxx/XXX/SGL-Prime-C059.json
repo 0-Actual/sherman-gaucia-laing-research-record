@@ -1,0 +1,36 @@
+{
+  "purpose": "Conditional teaching edition; file integrity only",
+  "method": "SGL Prime C059 \u00b7 file mode",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "bytes": 9441,
+      "c059": "sglp3:b2b512:v1:file:caa960b714774ed4f7bfccf782f93de6f9eb50aeccf197c52b97d99e981e31f3a256d84137b20517c5327e0e1ec9d18133ba0d5b62dfc3ef6e0383d7f9c212c1"
+    },
+    {
+      "path": "records/2026-12-14-paper-thirty/FINITE-STUDY.md",
+      "bytes": 1174,
+      "c059": "sglp3:b2b512:v1:file:6fe6424bb8ef878c0a3d9e489c31c4495265bec6a6f43bc7376db856e29f39b3d811ae806ff1192280ba526dfc9ba20d0bf884375e40b0b4b0a62c70baa0440b"
+    },
+    {
+      "path": "records/2026-12-14-paper-thirty/Paper-Thirty-QEL-Reading-Edition.html",
+      "bytes": 234781,
+      "c059": "sglp3:b2b512:v1:file:6f32ed13189cabfa3ce6979cb8612e868d58d281b8011bd2221fa79787a918ce39a2711f42f73960c048a71bec62c7d1601e3e087d34d1471ec8e6a78b2b59bc"
+    },
+    {
+      "path": "records/2026-12-14-paper-thirty/README.md",
+      "bytes": 1139,
+      "c059": "sglp3:b2b512:v1:file:8e54da3cc73c9b70c4765dc5d7ab427857239734665bb82abac562c272479820cda99d846cae139b6f70b5fda809e5a1e015ff976c6aacf6ec818216531c1743"
+    },
+    {
+      "path": "records/2026-12-14-paper-thirty/REVIEW-NOTES.md",
+      "bytes": 1457,
+      "c059": "sglp3:b2b512:v1:file:dfe8c7dcdd680715c373fd62b78f3cf2cf68bef099ffc6cf80d0243c2c4ed0e66a33d9f28747e92ddf7e66436a3a354df20d08641072ae1a0acb9c31b62443eb"
+    },
+    {
+      "path": "records/2026-12-14-paper-thirty/THIRD-PARTY-NOTICES.md",
+      "bytes": 15060,
+      "c059": "sglp3:b2b512:v1:file:357f51bd65cd78a30a524d6184411b6137756e2b76cc6df0cfb30bac49c8ceaf0dcb13212e5ee2fd39b221e86e39cb622011e911117e33b914b5289f6819ebed"
+    }
+  ]
+}
