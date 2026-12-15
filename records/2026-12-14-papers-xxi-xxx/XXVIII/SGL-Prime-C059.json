@@ -1,0 +1,37 @@
+{
+  "edition": "Quantum.Earth.Laing · Paper Twenty-Eight · 14 December 2026",
+  "purpose": "Integrity comparison for the six files below. A file fingerprint does not establish authorship or authorize a release.",
+  "method": "SGL Prime C059 · file mode",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "bytes": 9441,
+      "c059": "sglp3:b2b512:v1:file:caa960b714774ed4f7bfccf782f93de6f9eb50aeccf197c52b97d99e981e31f3a256d84137b20517c5327e0e1ec9d18133ba0d5b62dfc3ef6e0383d7f9c212c1"
+    },
+    {
+      "path": "records/2026-12-14-paper-twenty-eight/FINITE-STUDY.md",
+      "bytes": 5392,
+      "c059": "sglp3:b2b512:v1:file:9d972db5158d9110ec597b9ec35b96ebc55f64708f17c0272ffe037310cee7c8b42e1bf59a19da06150de2b0465a0ae4e8f171c1f69d81ec1e49fdff24476da7"
+    },
+    {
+      "path": "records/2026-12-14-paper-twenty-eight/Paper-Twenty-Eight-QEL-Reading-Edition.html",
+      "bytes": 306135,
+      "c059": "sglp3:b2b512:v1:file:6b506acdc244743f78b3f051c7a784d005710f93770767136e70a4d07ba8206a90567b686ba5ab5a042979ed59a4a4bcf69f0fca0401e1fbd1cdc65f79bb9c2b"
+    },
+    {
+      "path": "records/2026-12-14-paper-twenty-eight/README.md",
+      "bytes": 1569,
+      "c059": "sglp3:b2b512:v1:file:c281152a0e55240507469ddd4ca1e042806dc4cf97a97aecead3270a04faf78a0daae812dfa5bf9acc05a5aa60f8cc8c0fb5be42688cf2b28a7dcaab83aa2307"
+    },
+    {
+      "path": "records/2026-12-14-paper-twenty-eight/REVIEW-NOTES.md",
+      "bytes": 3431,
+      "c059": "sglp3:b2b512:v1:file:3c75cbbd9e4dbb0e356eae1cfb05b02cc5a888738b349a09b5cd6293b60276558db08c4b0f4a17c2d687d505564c6e663415b665358fadaf97cfc12519da0e87"
+    },
+    {
+      "path": "records/2026-12-14-paper-twenty-eight/THIRD-PARTY-NOTICES.md",
+      "bytes": 15058,
+      "c059": "sglp3:b2b512:v1:file:e696da52d801bf27db373c27b7b698c45857605fae337b6559e92ed9f016d1407d4c17ca187c76faa4bedaef6f3f88be14a8c3ca1aa435442a6365837dfe131a"
+    }
+  ]
+}
