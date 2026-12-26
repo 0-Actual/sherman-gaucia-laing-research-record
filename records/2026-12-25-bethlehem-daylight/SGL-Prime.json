@@ -1,0 +1,62 @@
+{
+  "title": "The birth of Jesus Christ and the light on the road to Bethlehem",
+  "author": "Sherman Gaucia Laing",
+  "project": "Laing Labs / Quantum.Earth.Laing",
+  "version": 1,
+  "studyDate": "2026-12-25",
+  "kind": "Numerical simulation of a hypothetical orbit",
+  "profile": "QEL-SGLP3-BLAKE2B512-v1",
+  "purpose": "file",
+  "scope": "Study document, eight simulation tables and movie. Excludes this manifest.",
+  "integrity": "Content fingerprints only. The Git commit records publication separately.",
+  "files": {
+    "Bethlehem-Daylight.mp4": {
+      "bytes": 877193,
+      "sgl": "sglp3:b2b512:v1:file:67fd9988a53464580d5fbaa7b7378004b69792d985786d7eb5b29a29f18f9cfd80d2e5137ceca8bf064ce5ecf58784147ace514c2c69e68afedf7bc76497a551"
+    },
+    "README.md": {
+      "bytes": 9322,
+      "sgl": "sglp3:b2b512:v1:file:61df6751edf3d7bb815ed143619dc4e2bb398b662c7bde3a0a8d49d6618c3165700ddcdde2a513f5948205c7455a66cefd58cbdfa59e8a89d567c811b8d1e971"
+    },
+    "dates.csv": {
+      "bytes": 3159,
+      "sgl": "sglp3:b2b512:v1:file:a6dcaa54706348052a9d03aa1429b7a7d516c7154368b541d99f2094f261a03438bb6e1e10fa161171350c576860909f3ae0f2101db946b76d4300d509a37315",
+      "rows": 11
+    },
+    "daylight.csv": {
+      "bytes": 62204,
+      "sgl": "sglp3:b2b512:v1:file:125bbe3b6bee44deb7e985cf6c7d6e06fb8074741538a357d5e9ccb48ab5616f605ecaac371c642d3c0964b0e7ed4f433d5efcef37e5b2be37743de6291592b3",
+      "rows": 211
+    },
+    "printGrid.csv": {
+      "bytes": 66182,
+      "sgl": "sglp3:b2b512:v1:file:0776548ee5f65b4080f0049c6a5ced6ad48b8fe580d172066abd16922491d4ab463694a4c808a7fda93e2874bb8127ca22971c28b117ea8fd25ff2765a0d7dd3",
+      "rows": 243
+    },
+    "route.csv": {
+      "bytes": 83550,
+      "sgl": "sglp3:b2b512:v1:file:c18d785b357580e366f230478ca5296246674bc8ecc75f1201006b21fee6621ee14469e8bbf656c03ddc0b8ebb262235412e0950b482130557210397fa265b48",
+      "rows": 481
+    },
+    "scenarios.csv": {
+      "bytes": 12315,
+      "sgl": "sglp3:b2b512:v1:file:807925eba9a08bae662fb094ab8274bd75c3c0223d33893d9328c7612d21612dde07dda77d0f3574065a5a0b7c6e8647d80a8189b46dc9cac881826004fbfc7b",
+      "rows": 176
+    },
+    "spring.csv": {
+      "bytes": 4364,
+      "sgl": "sglp3:b2b512:v1:file:20c402209807982160a11ebc47c0aafda13e124963f9817d45628a217b4d3e41356137d455c3dedae86612507aeaa1f1dbf3310d117a9fb092f4af74f3c221a2",
+      "rows": 101
+    },
+    "variants.csv": {
+      "bytes": 1875,
+      "sgl": "sglp3:b2b512:v1:file:71570c8ac56dc4356dd56019a6571b1fa2d0c33e2075e0d37aa5f5f2956f1104667bd4373f21c0e2e998bfdc078bed5f8b82ec8811af136b06209ca6d1f6a3f2",
+      "rows": 6
+    },
+    "walks.csv": {
+      "bytes": 26912,
+      "sgl": "sglp3:b2b512:v1:file:bb33274d2af06545adcdb73f6b2364924e4676f2fe8f178a07974b5d99faada32b3736658f9a697716b908cae22d0d4dd67571ca42c8d9bf60b7eeb8aabe9441",
+      "rows": 100
+    }
+  }
+}
